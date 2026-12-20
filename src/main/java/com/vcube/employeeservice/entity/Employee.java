@@ -13,7 +13,7 @@ import lombok.Setter;
 @Setter
 @Getter
 public class Employee {
-	
+//	table created 
 	
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
