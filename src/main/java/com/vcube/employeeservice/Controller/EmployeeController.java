@@ -16,6 +16,7 @@ public class EmployeeController {
 	
 	@GetMapping("/getemp/{id}")
 	public EmployeeResponse getEmployee(@PathVariable Integer id){
+		//start getEmploye 
 		return employeeService.getEmployeeById(id);
 	}
 }
